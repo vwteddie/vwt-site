@@ -40,22 +40,24 @@ s{text-decoration-color:var(--red);text-decoration-thickness:4px}
 .a1 .save b{font-family:Anton;font-weight:400;font-size:66px;line-height:1;color:var(--green)}
 .a1 .chips{margin-bottom:24px}
 /* ---- AD 2: menu ---- */
-.a2 .shade{background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.08) 12%,rgba(0,0,0,.55) 24%,rgba(0,0,0,.6) 45%,rgba(0,0,0,.8) 80%,#000 100%)}
+.a2{background:#000}
+.a2 .photo{bottom:auto;height:var(--ph)}
+.a2 .shade{background:linear-gradient(180deg,rgba(0,0,0,.5) 0px,rgba(0,0,0,0) 170px,rgba(0,0,0,0) calc(var(--ph) - 230px),#000 var(--ph),#000 100%)}
 .a2 h1,.a2 .lead{text-shadow:0 4px 24px rgba(0,0,0,.85),0 2px 4px rgba(0,0,0,.8)}
 .a2 .top{position:absolute;left:56px;right:56px;top:var(--top);display:flex;justify-content:space-between;align-items:center}
 .a2 .body{position:absolute;left:56px;right:56px;bottom:var(--bot)}
-.a2 h1{font-size:104px;margin-bottom:8px}
+.a2 h1{font-size:86px;margin-bottom:10px;white-space:nowrap}
 .a2 h1 .hl{color:var(--orange)}
-.a2 .lead{font:800 30px/1.25 Inter;color:#e4e4ea;margin-bottom:26px}
-.a2 .row{display:flex;align-items:center;gap:18px;background:rgba(14,14,17,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:2px solid rgba(255,255,255,.18);border-radius:18px;padding:20px 24px;margin-bottom:14px}
-.a2 .row.best{border-color:var(--orange);background:linear-gradient(90deg,rgba(255,106,0,.38),rgba(14,14,17,.62) 75%)}
+.a2 .lead{font:800 28px/1.25 Inter;color:#e4e4ea;margin-bottom:20px}
+.a2 .row{display:flex;align-items:center;gap:18px;background:#16161a;border:2px solid rgba(255,255,255,.14);border-radius:18px;padding:16px 24px;margin-bottom:12px}
+.a2 .row.best{border-color:var(--orange);background:linear-gradient(90deg,rgba(255,106,0,.3),#16161a 75%)}
 .a2 .row .n{flex:1;font:900 32px/1.1 Inter}
 .a2 .row .n small{display:block;font:800 21px/1.3 Inter;color:#b4b4bd;margin-top:4px}
 .a2 .row .badge{display:inline-block;background:var(--orange);color:#000;font:900 17px/1 Inter;letter-spacing:2px;padding:7px 10px;border-radius:7px;margin-left:10px;vertical-align:4px}
-.a2 .row .p{text-align:right}
-.a2 .row .p b{font-family:Anton;font-weight:400;font-size:68px;line-height:1}
-.a2 .row .p s{display:block;font:800 27px/1 Inter;color:#c4c4cc;margin-top:4px}
-.a2 .note{text-shadow:0 2px 8px rgba(0,0,0,.9);font:800 24px/1.3 Inter;color:#b4b4bd;margin:8px 0 22px}
+.a2 .row .p{display:flex;flex-direction:row-reverse;align-items:center;gap:14px}
+.a2 .row .p b{font-family:Anton;font-weight:400;font-size:64px;line-height:1}
+.a2 .row .p s{font:800 27px/1 Inter;color:#c4c4cc}
+.a2 .note{font:800 24px/1.3 Inter;color:#b4b4bd;margin:6px 0 20px}
 .a2 .note b{color:var(--green)}
 /* ---- AD 3: graduates ---- */
 .a3{background:#0d0d0f}
@@ -100,12 +102,12 @@ const T={
     <div class="chips"><span class="chip">👥 Only <b>4 students</b> per class</span><span class="chip">🔥 Hands-on class</span><span class="chip">📍 San Leandro, CA</span></div>
     ${bar('Claim my seat')}
   </div></div>`,
-'2':()=>`<div class="ad ${fmt} a2" style="--top:${TOP}px;--bot:${BOT}px">
-  <div class="photo" style="background-image:url(img/${q.get('bg')||'orange-door-maserati'}.jpg);--pos:${q.get('pos')||(S?'35% 0%':'30% 40%')}"></div><div class="shade"></div>
+'2':()=>`<div class="ad ${fmt} a2" style="--top:${TOP}px;--bot:${BOT}px;--ph:${S?1060:660}px">
+  <div class="photo" style="background-image:url(img/${q.get('bg')||'layout-map-mercedes-full'}.jpg);--pos:${q.get('pos')||(S?'70% 0%':'50% 55%')}"></div><div class="shade"></div>
   <div class="top">${logo}${tag}</div>
   <div class="body">
     <div><span class="course">🎓 In-person training course</span></div>
-    <h1 class="H">Black Friday<br><span class="hl">course sale</span></h1>
+    <h1 class="H">Black Friday <span class="hl">course sale</span></h1>
     <p class="lead">Hands-on tint &amp; PPF training. Max 4 students per class.</p>
     <div class="row"><div class="n">Window Tint Course<small>2 days, hands-on</small></div><div class="p"><b class="H">$497</b><s>$895</s></div></div>
     <div class="row"><div class="n">Clear &amp; Color PPF Course<small>3 days, hands-on</small></div><div class="p"><b class="H">$997</b><s>$1,446</s></div></div>
