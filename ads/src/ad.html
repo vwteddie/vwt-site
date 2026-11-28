@@ -40,7 +40,8 @@ s{text-decoration-color:var(--red);text-decoration-thickness:4px}
 .a1 .save b{font-family:Anton;font-weight:400;font-size:66px;line-height:1;color:var(--green)}
 .a1 .chips{margin-bottom:24px}
 /* ---- AD 2: menu ---- */
-.a2 .shade{background:linear-gradient(180deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.2) 26%,rgba(0,0,0,.35) 40%,rgba(0,0,0,.92) 56%,#000 100%)}
+.a2 .shade{background:linear-gradient(180deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,.05) 16%,rgba(0,0,0,.2) 30%,rgba(0,0,0,.88) 50%,#000 100%)}
+.a2 h1,.a2 .lead{text-shadow:0 4px 24px rgba(0,0,0,.85),0 2px 4px rgba(0,0,0,.8)}
 .a2 .top{position:absolute;left:56px;right:56px;top:var(--top);display:flex;justify-content:space-between;align-items:center}
 .a2 .body{position:absolute;left:56px;right:56px;bottom:var(--bot)}
 .a2 h1{font-size:104px;margin-bottom:8px}
@@ -100,7 +101,7 @@ const T={
     ${bar('Claim my seat')}
   </div></div>`,
 '2':()=>`<div class="ad ${fmt} a2" style="--top:${TOP}px;--bot:${BOT}px">
-  <div class="photo" style="background-image:url(img/${S?'stretching-portrait':'maserati'}.jpg);--pos:${S?'50% 20%':'50% 35%'}"></div><div class="shade"></div>
+  <div class="photo" style="background-image:url(img/${q.get('bg')||'tint-heat-shrink'}.jpg);--pos:${q.get('pos')||(S?'64% 20%':'62% 22%')}"></div><div class="shade"></div>
   <div class="top">${logo}${tag}</div>
   <div class="body">
     <div><span class="course">🎓 In-person training course</span></div>
